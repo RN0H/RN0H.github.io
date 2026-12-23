@@ -6,9 +6,9 @@ Public site: [https://rn0h.github.io/](https://rn0h.github.io/)
 
 | Section | Description |
 |--------|-------------|
-| [index.html](index.html) | **Home** — links to Academia and Portfolio (Figma) |
+| [index.html](index.html) | **Home** — portfolio: research, projects, experience, builds, contact |
 | [academia/index.html](academia/index.html) | Research, experience, projects, publications |
-| Portfolio | Interactive **Figma** prototype (external) |
+| [media/](media), [fonts/](fonts) | Images, videos and font used by the home page |
 
 Branches **master** and **new_website** can stay in sync; merge into **master** for the default GitHub Pages branch if you use branch-based publishing.
 
@@ -21,6 +21,6 @@ Branches **master** and **new_website** can stay in sync; merge into **master** 
 
 | Path | Role |
 |------|------|
-| [`index.html`](index.html) | Home hub |
-| [`style.css`](style.css) | Dark theme for home |
+| [`index.html`](index.html) | Home page (self-contained HTML, CSS and JS) |
+| [`style.css`](style.css) | Unused by the current home page |
 | [`stylesheet.css`](stylesheet.css) | Academia page styling |
